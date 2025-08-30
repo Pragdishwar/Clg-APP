@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Application Form</title>
+    <link rel="stylesheet" href="styy.css"> <!-- External CSS -->
+    <style>
+        /* Internal CSS */
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+        }
+        h2 {
+            text-align: center;
+            color: #34495e;
+        }
+    </style>
+</head>
+<body style="background-color: #c8dce4;"> <!-- Inline CSS -->
+    <header>
+        <img src="C:\Users\pragd\Desktop\pragdish\HTML\IA 2\CIT.jpg" alt="CIT">
+        <h1 style="font-family: Arial, sans-serif;">Welcome to CHENNAI INSTITUTE OF TECHNOLOGY</h1>
+        <nav><center>
+           <a href="#prog">Our Programs</a> |
+           <a href="#adm">Admissions</a> |
+           <a href="#Inquiry">Inquiry Form</a> |
+           <a href="#cus">For Contact</a>
+        </center>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2 id="prog">Our Programs</h2>
+            <p style="font-family: Arial, sans-serif; max-width: 600px; margin: auto;">
+                We offer a variety of programs to help you achieve your academic and professional goals. Explore our undergraduate and postgraduate courses to find the perfect fit for your future.
+            </p>
+            <p>Under Graduate Programme</p>
+            <ol>
+            <li>B.E.Computer Science and Engineering </li>
+            <li>B.E.Computer Science and Engineering – Cyber Security</li>
+            <li>B.E.Computer Science and Engineering – Artificial Intelligence & Machine Learning</li>
+            <li>B.E.Electronics and Communication Engineering</li>
+            <li>B.E.Electronics and Communication – Advanced Communication Technology</li></li>
+            <li>B.E.Electronics Engineering – VLSI Design & Technology</li>
+            <li>B.E.Biomedical Engineering</li>
+            <li>B.E.Electrical and Electronics Engineering</li>
+            <li>B.E.Mechatronics</li>
+            <li>B.E.Mechanical Engineering</li>
+            <li>B.E.Civil Engineering</li>
+            <li>B.Tech.Information Technology</li>
+            <li>B.Tech.Artificial Intelligence & Data Science</li>
+            <li>B.Tech.Computer Science & Business Systems</li>
+            </ol>
+            <p>Post Graduate Programme</p>
+            <ol>
+            <li>M.E.Applied Electronics</li>
+            <li>M.E.CAD/CAM</li>
+            <li>M.E.Computer Science and Engineering</li>
+            <li>M.E.Electronics and Communication – VLSI Design</li>
+            <li>M.E.Electronics and Communication – Advanced Communication Technology</li>
+            </ol>
+        </section>
+
+        <section>
+            <h2 id="adm">Admissions</h2>
+            <p style="font-family: Arial, sans-serif; max-width: 600px; margin: auto;">
+                Our admission process is straightforward. Check out the requirements and get started on your journey to becoming a part of our vibrant community.
+            </p>
+        </section>
+
+        <section>
+            <h2 id="Inquiry">Inquiry Form</h2>
+            <form action="#" method="post">
+                <label for="name" style="display: block; margin-bottom: 8px;">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="dob">D.O.B:</label>
+                <input type="date" id="dob" name="D.O.B:" required>
+
+               <label for="gender">Gender:</label>
+               <select name="gender"  required>
+               <option value="">Please select one…</option>
+               <option value="female">Female</option>
+               <option value="male">Male</option>
+               <option value="non-binary">Non-Binary</option>
+               <option value="other">Other</option>
+               <option value="Prefer not to answer">Perfer not to Answer</option>
+               </select>
+
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                <select  required>
+                 <!-- option tag starts -->
+                <option>Programmes</option>
+                <option value="B.E.Computer Science and Engineering ">B.E.Computer Science and Engineering </option>
+                <option value="B.E.Computer Science and Engineering – Cyber Security">B.E.Computer Science and Engineering – Cyber Security</option>
+                <option value="B.E.Computer Science and Engineering – Artificial Intelligence & Machine Learning">B.E.Computer Science and Engineering – Artificial Intelligence & Machine Learning</option>
+                <option value="B.E.Electronics and Communication Engineering">B.E.Electronics and Communication Engineering</option>
+                <option value="B.E.Electronics and Communication – Advanced Communication Technology">B.E.Electronics and Communication – Advanced Communication Technology</option>
+                <option value="B.E.Electronics Engineering – VLSI Design & Technology">B.E.Electronics Engineering – VLSI Design & Technology</option>
+                <option value="B.E.Biomedical Engineering">B.E.Biomedical Engineering</option> 
+                <option value="B.E.Electrical and Electronics Engineering">B.E.Electrical and Electronics Engineering</option>
+                <option value="B.E.Mechatronics">B.E.Mechatronics</option>
+                <option value="B.E.Mechanical Engineering">B.E.Mechanical Engineering</option>
+                <option value="B.E.Civil Engineering">B.E.Civil Engineering</option>
+                <option value="B.Tech.Information Technology">B.Tech.Information Technology</option>
+                <option value="B.Tech.Artificial Intelligence & Data Science">B.Tech.Artificial Intelligence & Data Science</option>
+                <option value="B.Tech.Computer Science & Business Systems">B.Tech.Computer Science & Business Systems</option>
+                <option value="M.E.Applied Electronics">M.E.Applied Electronics</option>
+                <option value="M.E.CAD/CAM">M.E.CAD/CAM</option>
+                <option value="M.E.Computer Science and Engineering">M.E.Computer Science and Engineering</option>
+                <option value="M.E.Electronics and Communication – VLSI Design">M.E.Electronics and Communication – VLSI Design</option>
+                <option value="M.E.Electronics and Communication – Advanced Communication Technology">M.E.Electronics and Communication – Advanced Communication Technology</option>
+                <!-- option tag ends -->
+                </select>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+
+                <button onclick="pop()" type="submit">Submit</button>
+            </form>
+        </section>
+        <script>
+            function pop() {
+                if(document.getElementById("name").value == "" || document.getElementById("dob").value == "" || document.getElementById("email").value == "" || document.getElementById("message").value == "") {
+                    alert("Please fill in all the fields!");
+                    return;
+                }
+                alert("Your Inquiry has been submitted successfully!");
+            }
+        </script>
+
+        <section>
+        <h2 id ="cus">For Contact</h2><center>
+        <a href="https://www.citchennai.edu.in/">Location</a>
+        <p>Email: CIT.chennai@gmail.com</p>
+        <p>Phone: 9443344966</p></center>
+    </section>
+       
+    </main>
+    
+    <footer>
+        <p>&copy; 2024 Chennai Institute Of Technology. All rights reserved.</p>
+    </footer>
+</body>
+</html>
